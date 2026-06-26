@@ -333,7 +333,7 @@ Data Analyst | Power BI Developer | SQL | Python | Excel | Manufacturing & Busin
 ### Connect With Me
 
 * LinkedIn: [www.linkedin.com/in/shivamkrrajput](http://www.linkedin.com/in/shivamkrrajput)
-* GitHub: github.com/shivamkrrajput
+* GitHub: https://github.com/rajputshivam011
 
 ---
 
